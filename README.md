@@ -10,7 +10,7 @@ I'm now strengthening my hands-on engineering skills with Python, SQL, APIs, Cla
 
 ## What I'm Building
 
-### 1. Python ICP Scoring & Lead Qualification Engine
+### 1. [Python ICP Scoring & Lead Qualification Engine](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/quivly-onboarding-engine)
 **Status: Working prototype**
 
 A configurable lead scoring system for B2B SaaS account qualification.
@@ -20,8 +20,10 @@ A configurable lead scoring system for B2B SaaS account qualification.
 - CSV export for HubSpot CRM imports.
 - 15 pytest tests covering scoring logic and boundary conditions.
 - GitHub Actions CI that runs tests automatically on pushes and pull requests.
+- 
+- [View automated tests](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/quivly-onboarding-engine/test_icp_scorer.py) | [View GitHub Actions](https://github.com/kartikeyj94-maker/builder-track-2027/actions)
 
-### 2. Customer Onboarding & Portfolio Health Engine
+### 2. [Customer Onboarding & Portfolio Health Engine](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/quivly-onboarding-engine/portfolio_engine.py)
 **Status: Working Python prototype**
 
 A Python-based onboarding tracker that monitors implementation milestones across multiple customers.
@@ -32,7 +34,7 @@ A Python-based onboarding tracker that monitors implementation milestones across
 - JSON reporting and seven automated tests.
 - File handling, input validation and exception-handling practice.
 
-### 3. Clay + HubSpot GTM Operations Lab
+### 3. [Clay + HubSpot GTM Operations Lab](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/quivly-onboarding-engine)
 **Status: Hands-on prototypes; integration in progress**
 
 Exploring how account research, qualification and CRM operations can work together.
