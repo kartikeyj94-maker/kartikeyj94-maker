@@ -45,6 +45,16 @@ Exploring how account research, qualification and CRM operations can work togeth
 - Imported synthetic company scoring data into HubSpot using CSV.
 - Documented lifecycle governance, SDR handoffs and outbound safeguards.
 
+**Builder Track 2027:**
+
+## Featured project — AI-Powered Signal-Based GTM Engine
+
+Built an independent Proofline-inspired GTM prototype using Claygent, structured JSON, deterministic JavaScript scoring and AI-assisted outreach. Tested five accounts, identified two high-priority accounts and generated two unsent email drafts. Designed a proposed 30-account activation experiment. See the [project, prompts, scoring logic and limitations](./proofline-gtm-engine).
+
+**Validation (30 November 2026):** 30 Python tests passed across the Quivly project; all standalone JavaScript scoring and priority assertions passed locally.
+
+[Explore the featured project](./proofline-gtm-engine)
+
 **Next milestone:** Direct API-based integration between research, Python scoring and HubSpot, with validation, error handling and human approval.
 
 ## Technical Skills
