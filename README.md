@@ -2,9 +2,9 @@
 
 **Revenue Operations · GTM Engineering · AI Automation**
 
-I'm a RevOps and GTM professional with 6+ years of experience in B2B technology, healthcare and strategic partnerships, with an MBA from TIAS School for Business and Society (Netherlands). I build practical systems that connect commercial operations with Python, CRM workflows, APIs and AI-assisted research.
+I'm a RevOps and GTM professional with 5+ years of experience in B2B technology, healthcare and strategic partnerships, with an MBA from TIAS School for Business and Society (Netherlands). I build practical systems that connect commercial operations with Python, CRM workflows, APIs and AI-assisted research.
 
-At Orange Health Labs, I helped automate approximately **80% of 15,000 monthly partner orders** through API-enabled workflows, reducing operational errors from around **30% to below 1%**. These are professional experience claims; the public portfolio below uses independent prototypes and synthetic data.
+At Orange Health Labs, I helped automate approximately **90% of 15,000 monthly partner orders** through API-enabled workflows, reducing operational errors from around **30% to below 1%**. These are professional experience claims; the public portfolio below uses independent prototypes and synthetic data.
 
 ## Featured portfolio projects
 
