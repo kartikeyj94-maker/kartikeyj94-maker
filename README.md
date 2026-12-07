@@ -8,7 +8,7 @@ I enjoy winning customers, building partnerships and figuring out why commercial
 
 ## Commercial experience
 
-- **Enterprise sales and partnerships:** Managed a $2M+ partner portfolio across 50+ strategic accounts at Orange Health Labs, including Amazon, Tata MD, Fortis and Ultrahuman.
+- **Enterprise sales and partnerships:** Managed a $1.8M+ partner portfolio across 50+ strategic accounts at Orange Health Labs, including Amazon, Tata MD, Fortis, DE Shaw, HCL Healthcare and Ultrahuman.
 - **Business transformation:** Helped automate approximately 90% of 15,000 monthly partner orders through API-enabled workflows, reducing operational errors from around 30% to below 1%.
 - **GTM and RevOps:** Experience across full-cycle sales, partner growth, customer onboarding, CRM workflows, revenue forecasting and cross-functional execution.
 
