@@ -16,21 +16,25 @@ These are professional experience highlights, separate from the synthetic-data p
 
 ## Featured project — Customer Onboarding & Health Engine
 
-[Explore the flagship project](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/customer-onboarding-engine)
+[Explore the standalone product](https://github.com/kartikeyj94-maker/customer-onboarding-engine) · [v0.1.0 release](https://github.com/kartikeyj94-maker/customer-onboarding-engine/releases/tag/v0.1.0)
 
 A working FastAPI prototype that turns simulated CRM deal closures into onboarding plans, explainable customer health scores, prioritised CSM actions and portfolio intelligence.
 
 | Delivery evidence | Result |
 |---|---|
 | REST API endpoints | 10 |
-| Automated Python tests | 201 service tests · 236 repository-wide |
-| Automated code review | 14/14 development review threads resolved; 13 explicitly confirmed fixed |
+| Automated Python tests | 208 passing in standalone CI |
+| Automated code review | 14/14 original development review threads resolved; 13 explicitly confirmed fixed |
 | End-to-end demonstration | All six scenes personally completed |
-| GitHub Actions | All three jobs passing at sprint closeout |
+| Demo portfolio | 3 fictional customers; $144k contract value, $36k associated with at-risk onboarding |
 
-[Product requirements (PRD)](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/customer-onboarding-engine/PRD.md) · [Development report (PDR)](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/customer-onboarding-engine/PDR.md) · [Technical README](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/customer-onboarding-engine/README.md) · [Reproducible demo](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/customer-onboarding-engine/DEMO.md)
+[Case study](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/CASE_STUDY.md) · [Product requirements](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/PRD.md) · [Architecture](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/ARCHITECTURE.md) · [Reproducible demo](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/DEMO.md)
 
-[![Python and JavaScript tests](https://github.com/kartikeyj94-maker/builder-track-2027/actions/workflows/python-tests.yml/badge.svg?branch=main)](https://github.com/kartikeyj94-maker/builder-track-2027/actions/workflows/python-tests.yml)
+[![Standalone tests](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml)
+
+[View actual portfolio API output](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/assets/portfolio-summary.png) · [View webhook reliability evidence](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/assets/webhook-reliability.png)
+
+AI-assisted local prototype; fictional data, no live CRM integration or measured customer impact. At-risk contract value is not a forecast of revenue loss.
 
 ## Other projects
 
