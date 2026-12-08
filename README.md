@@ -2,7 +2,7 @@
 
 **Enterprise Sales & Strategic Partnerships | GTM & Revenue Operations | Commercial Operator Who Builds**
 
-I'm a commercial professional with 6+ years of experience across B2B technology, enterprise sales, strategic partnerships and revenue operations, complemented by an MBA from TIAS School for Business and Society, Netherlands.
+I'm a commercial professional with 5+ years of experience across B2B technology, enterprise sales, strategic partnerships and revenue operations, complemented by an MBA from TIAS School for Business and Society, Netherlands.
 
 I enjoy winning customers, building partnerships and figuring out why commercial processes break. I'm now extending that experience into hands-on GTM engineering, API integrations and AI-assisted product development.
 
