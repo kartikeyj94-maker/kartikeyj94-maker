@@ -1,61 +1,95 @@
-# Kartikey Jain
+# Hi, I'm Kartikey Jain
 
-**Enterprise Sales & Strategic Partnerships | GTM & Revenue Operations | Commercial Operator Who Builds**
+**Commercial operator who builds | GTM Engineering · Revenue Operations · AI & Technical Delivery**
 
-I'm a commercial professional with 5+ years of experience across B2B technology, enterprise sales, strategic partnerships and revenue operations, complemented by an MBA from TIAS School for Business and Society, Netherlands.
+I come from enterprise sales, strategic partnerships and revenue operations. After years of working with customers, negotiating partnerships and coordinating integrations, I wanted to build the systems behind those commercial processes myself.
 
-I enjoy winning customers, building partnerships and figuring out why commercial processes break. I'm now extending that experience into hands-on GTM engineering, API integrations and AI-assisted product development.
+I'm an MBA graduate from TIAS School for Business and Society, Netherlands, currently building practical software at the intersection of GTM, customer deployment and B2B product development.
+
+[LinkedIn](https://www.linkedin.com/in/kartikeyjain94/) · [Engineering portfolio](https://github.com/kartikeyj94-maker/builder-track-2027) · [Learning log](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/LEARNING_LOG.md)
 
 ## Commercial experience
 
-- **Enterprise sales and partnerships:** Managed a $1.8M+ partner portfolio across 50+ strategic accounts at Orange Health Labs, including Amazon, Tata MD, Fortis, DE Shaw, HCL Healthcare and Ultrahuman.
-- **Business transformation:** Helped automate approximately 90% of 15,000 monthly partner orders through API-enabled workflows, reducing operational errors from around 30% to below 1%.
-- **GTM and RevOps:** Experience across full-cycle sales, partner growth, customer onboarding, CRM workflows, revenue forecasting and cross-functional execution.
+- Managed a **$1.8M+ partner portfolio across 50+ strategic accounts** at Orange Health Labs, including Amazon, Tata MD, Fortis and Ultrahuman.
+- Helped automate approximately **90% of 15,000 monthly partner orders** through API-enabled workflows, reducing operational errors from around 30% to below 1%.
+- Experienced in enterprise acquisition, partner growth, customer onboarding, revenue forecasting, CRM automation and cross-functional delivery.
 
-These are professional experience highlights, separate from the synthetic-data portfolio below.
+## Selected engineering projects
 
-## Featured project — Customer Onboarding & Health Engine
+### 1. GTM Intelligence & CRM Integration Engine
 
-[Explore the standalone product](https://github.com/kartikeyj94-maker/customer-onboarding-engine) · [v0.1.0 release](https://github.com/kartikeyj94-maker/customer-onboarding-engine/releases/tag/v0.1.0)
+[Source code and documentation](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/learning/crm-integrations) · [Integration PR](https://github.com/kartikeyj94-maker/builder-track-2027/pull/18) · [Reliability fixes](https://github.com/kartikeyj94-maker/builder-track-2027/pull/19)
 
-A working FastAPI prototype that turns simulated CRM deal closures into onboarding plans, explainable customer health scores, prioritised CSM actions and portfolio intelligence.
+Connects HubSpot CRM and Clay company intelligence to a reusable, configuration-driven ICP qualification pipeline.
 
-| Delivery evidence | Result |
+- Live HubSpot REST API company retrieval and Clay CLI/OAuth connectivity.
+- Python data normalisation, evidence-based scoring and manual-review routing.
+- Dry-run CRM update previews that withhold scores when evidence is incomplete.
+- **162 passing integration regression tests**; all three CI jobs passed.
+
+Live connectivity was verified separately from the offline end-to-end demo. CRM writes are disabled; direct Clay REST authentication remains unresolved.
+
+### 2. Customer Onboarding & Health Engine
+
+[Standalone product](https://github.com/kartikeyj94-maker/customer-onboarding-engine) · [Case study](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/CASE_STUDY.md) · [Architecture](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/ARCHITECTURE.md) · [Demo](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/DEMO.md)
+
+A FastAPI prototype turning simulated CRM deal closures into onboarding plans, explainable health scores, prioritised CSM actions and portfolio intelligence.
+
+- **10 REST endpoints and 208 passing standalone CI tests.**
+- Authenticated simulated webhooks, idempotency, input validation and atomic persistence.
+- Personally operated six-scene product demonstration using fictional customers.
+
+[Swagger and API evidence](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/assets/swagger-api.png) · [Portfolio API output](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/assets/portfolio-summary.png)
+
+### 3. Open-source B2B ICP Lead Scorer
+
+[Repository](https://github.com/kartikeyj94-maker/b2b-icp-lead-scorer)
+
+A configurable lead qualification utility with weighted scoring, CSV batch processing and missing-data detection. **25 locally passing tests**, MIT licensed.
+
+### More experiments
+
+| Project | Focus |
 |---|---|
-| REST API endpoints | 10 |
-| Automated Python tests | 208 passing in standalone CI |
-| Automated code review | 14/14 original development review threads resolved; 13 explicitly confirmed fixed |
-| End-to-end demonstration | All six scenes personally completed |
-| Demo portfolio | 3 fictional customers; $144k contract value, $36k associated with at-risk onboarding |
+| [CRM Intelligence Assistant](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/learning/CRM_INTELLIGENCE_README.md) | CRM validation, deduplication, domain normalisation and operational reporting |
+| [Signal-Based GTM Engine](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/signal-gtm-engine) | Claygent research, buying signals and a 20-company qualification experiment |
+| [Enterprise CRM Transformation](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/learning/hubspot-ai/30-day-crm-audit-rebuild.md) | CRM governance, adoption and implementation planning |
 
-[Case study](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/CASE_STUDY.md) · [Product requirements](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/PRD.md) · [Architecture](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/ARCHITECTURE.md) · [Reproducible demo](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/DEMO.md)
+## Engineering evidence
 
-[![Standalone tests](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml)
+[![Builder Track CI](https://github.com/kartikeyj94-maker/builder-track-2027/actions/workflows/python-tests.yml/badge.svg?branch=main)](https://github.com/kartikeyj94-maker/builder-track-2027/actions/workflows/python-tests.yml)
+[![Standalone onboarding CI](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml)
 
-[View actual portfolio API output](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/assets/portfolio-summary.png) · [View webhook reliability evidence](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/assets/webhook-reliability.png)
-
-AI-assisted local prototype; fictional data, no live CRM integration or measured customer impact. At-risk contract value is not a forecast of revenue loss.
-
-## Other projects
-
-| Project | Commercial problem |
+| Builder Track milestone | Evidence as of December 11, 2026 |
 |---|---|
-| [ICP Scoring & Qualification Engine](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/icp-scoring-engine) | Prioritise leads using configurable scoring rules and CRM-ready exports; 20 tests. |
-| [Signal-Based GTM Engine](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/signal-gtm-engine) | Claygent research, structured qualification, deterministic scoring and draft outreach. |
-| [CRM Health Dashboard](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/customer-onboarding-engine/crm_health_dashboard.py) | Audit ownership, follow-up coverage and CRM data completeness using synthetic records. |
+| Cumulative Python tests | **478** locally verified across repository suites |
+| CRM integration tests | **162** (included in 478) |
+| External platforms | HubSpot REST API and Clay CLI/OAuth |
+| Continuous integration | [Three jobs passed](https://github.com/kartikeyj94-maker/builder-track-2027/actions/runs/48641438226) |
+
+Standalone test counts are reported separately and are not added to the Builder Track total.
 
 ## Toolkit
 
-**Commercial:** Enterprise sales, strategic partnerships, account management, GTM strategy, RevOps, customer success and business transformation.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?logo=hubspot&logoColor=white)
+![Clay](https://img.shields.io/badge/Clay-7655D6)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-**Systems and automation:** HubSpot, Salesforce, Clay, n8n, Postman, REST APIs, SQL, Python, FastAPI, Git, GitHub Actions, Cursor and Claude Code.
+**Engineering:** Python, SQL, JavaScript, FastAPI, Pydantic, REST APIs, webhooks, OAuth, JSON, Pytest, Git and GitHub Actions.
+
+**GTM systems:** HubSpot, Salesforce, Clay, n8n, CRM automation, lead qualification and customer lifecycle operations.
+
+**Development workflow:** Cursor, Claude Code, AI-assisted development, regression testing and documented code reviews.
 
 ## Building in public
 
-My [Builder Track 2027](https://github.com/kartikeyj94-maker/builder-track-2027) documents my progress from commercial operator to a more technically capable GTM professional.
+I'm following a structured 450-hour Builder Track across revenue engineering, enterprise AI delivery and B2B product development. My next areas of focus are LLM-powered workflows, tool calling, evaluations and cloud deployment.
 
-The portfolio contains AI-assisted prototypes built under my direction and review, using fictional or synthetic data. I personally operated the flagship demo; independent coding proficiency is still under development. No live CRM integration, production deployment or customer outcomes are claimed for these prototypes.
+These are guided, AI-assisted learning prototypes, not production deployments. I distinguish live platform connectivity from simulated workflows and automated test evidence from independent coding proficiency. Professional outcomes above are separate from portfolio experiments.
 
-## Connect
+I'm open to opportunities in **GTM Engineering, RevOps, Deployment Strategy, AI Solutions and Technical Implementation**, especially with teams building from zero to one.
 
-[LinkedIn](https://www.linkedin.com/in/kartikeyjain94/) · [Builder Track 2027](https://github.com/kartikeyj94-maker/builder-track-2027)
+[Let's connect on LinkedIn](https://www.linkedin.com/in/kartikeyjain94/)
