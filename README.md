@@ -18,16 +18,17 @@ I'm an MBA graduate from TIAS School for Business and Society, Netherlands, curr
 
 ### 1. GTM Intelligence & CRM Integration Engine
 
-[Source code and documentation](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/learning/crm-integrations) · [Integration PR](https://github.com/kartikeyj94-maker/builder-track-2027/pull/18) · [Reliability fixes](https://github.com/kartikeyj94-maker/builder-track-2027/pull/19)
+[Source code and documentation](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/learning/crm-integrations) · [Event-driven pipeline PR #34](https://github.com/kartikeyj94-maker/builder-track-2027/pull/34)
 
-Connects HubSpot CRM and Clay company intelligence to a reusable, configuration-driven ICP qualification pipeline.
+An event-driven GTM prototype connecting Clay, n8n and a Python/FastAPI backend through a temporary Cloudflare HTTPS tunnel, with a persistent SQLite review queue.
 
-- Live HubSpot REST API company retrieval and Clay CLI/OAuth connectivity.
-- Python data normalisation, evidence-based scoring and manual-review routing.
-- Dry-run CRM update previews that withhold scores when evidence is incomplete.
-- **162 passing integration regression tests**; all three CI jobs passed.
+- Personally operated a live Clay → n8n → FastAPI → SQLite integration using synthetic contacts.
+- Implemented separate webhook credentials, strict Pydantic validation, contact approval checks and evidence-based manual-review routing.
+- Verified snapshot-based deduplication and database persistence across application restarts.
+- Validated live Clay REST authentication and HubSpot API retrieval; separately created and verified three approved synthetic contacts in a designated HubSpot test portal.
+- **32 new automated tests** for webhook and review-queue behaviour; **502 passing learning-suite tests** after merging PR #34.
 
-Live connectivity was verified separately from the offline end-to-end demo. CRM writes are disabled; direct Clay REST authentication remains unresolved.
+The event-driven workflow is dry-run only: no CRM writes, no fabricated company evidence and no permanent production deployment. The separate contact-writer demonstration is restricted to synthetic contacts in a test portal.
 
 ### 2. Customer Onboarding & Health Engine
 
@@ -60,14 +61,15 @@ A configurable lead qualification utility with weighted scoring, CSV batch proce
 [![Builder Track CI](https://github.com/kartikeyj94-maker/builder-track-2027/actions/workflows/python-tests.yml/badge.svg?branch=main)](https://github.com/kartikeyj94-maker/builder-track-2027/actions/workflows/python-tests.yml)
 [![Standalone onboarding CI](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml)
 
-| Builder Track milestone | Evidence as of December 11, 2026 |
+| Builder Track milestone | Evidence as of December 27, 2026 |
 |---|---|
-| Cumulative Python tests | **478** locally verified across repository suites |
-| CRM integration tests | **162** (included in 478) |
-| External platforms | HubSpot REST API and Clay CLI/OAuth |
-| Continuous integration | [Three jobs passed](https://github.com/kartikeyj94-maker/builder-track-2027/actions/runs/48641438226) |
+| Learning regression suite | **502 passed** locally (`python -m pytest learning -q`) |
+| New webhook and queue tests | **32** (included in 502) |
+| External platforms | HubSpot REST API, Clay REST/CLI and n8n cloud |
+| Live event-driven demo | Authenticated HTTPS ingestion, validation and SQLite persistence |
+| Continuous integration | [PR #34](https://github.com/kartikeyj94-maker/builder-track-2027/pull/34) and [post-merge CI passed](https://github.com/kartikeyj94-maker/builder-track-2027/actions/runs/52125974524) |
 
-Standalone test counts are reported separately and are not added to the Builder Track total.
+The learning-suite count is reported separately from standalone project tests; counts are not combined.
 
 ## Toolkit
 
@@ -78,7 +80,7 @@ Standalone test counts are reported separately and are not added to the Builder 
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-**Engineering:** Python, SQL, JavaScript, FastAPI, Pydantic, REST APIs, webhooks, OAuth, JSON, Pytest, Git and GitHub Actions.
+**Engineering:** Python, SQL, JavaScript, FastAPI, Pydantic, REST APIs, webhooks, OAuth, JSON, SQLite, Pytest, Git and GitHub Actions.
 
 **GTM systems:** HubSpot, Salesforce, Clay, n8n, CRM automation, lead qualification and customer lifecycle operations.
 
