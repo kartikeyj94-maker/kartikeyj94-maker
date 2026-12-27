@@ -39,6 +39,10 @@ My approach: start with the business problem, understand the customer journey, t
 
 An integrated GTM engine for validating prospect data, preparing CRM contact previews and routing records that need more evidence or human review.
 
+[![Watch the GTM Intelligence Engine portfolio demo](https://img.youtube.com/vi/d0H2qNCnqWk/mqdefault.jpg)](https://youtu.be/d0H2qNCnqWk)
+
+[Watch the narrated GTM pipeline demo (2:38)](https://youtu.be/d0H2qNCnqWk) — Clay → n8n → FastAPI → SQLite, with qualification safeguards, duplicate prevention and zero CRM writes in this synthetic-data development demonstration.
+
 ```mermaid
 flowchart LR
     A[Clay] --> B[n8n]
