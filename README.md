@@ -4,7 +4,7 @@
 
 **GTM Engineering · Revenue Operations · AI Automation · Technical Implementation**
 
-I spent six-plus years building enterprise partnerships, growing revenue, improving customer operations and working alongside engineering teams. Now I'm learning to build the systems behind those commercial processes myself — from CRM workflows and lead qualification to authenticated APIs, backend services and event-driven integrations.
+I spent six-plus years building enterprise partnerships, growing revenue, improving customer operations and working alongside engineering teams. Now I'm learning to build the systems behind those commercial processes myself from CRM workflows and lead qualification to authenticated APIs, backend services and event-driven integrations.
 
 MBA, TIAS School for Business and Society, Netherlands. Based in India, with international experience across Europe and India.
 
