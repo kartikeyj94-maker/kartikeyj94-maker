@@ -148,7 +148,7 @@ I document my work through pull requests, reproducible examples, case studies an
 
 ---
 
-## 🎉 Beyond the keyboard
+## What makes me human
 
 Life isn't all APIs, pull requests and CRM records.
 
