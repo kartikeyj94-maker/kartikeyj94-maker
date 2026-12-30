@@ -2,160 +2,158 @@
 
 ### Commercial operator who builds.
 
-**GTM Engineering · Revenue Operations · AI Automation · Technical Implementation**
+**GTM Engineering · Revenue Operations · AI Solutions & Deployment · Technical Implementation**
 
-I spent six-plus years building enterprise partnerships, growing revenue, improving customer operations and working alongside engineering teams. Now I'm learning to build the systems behind those commercial processes myself from CRM workflows and lead qualification to authenticated APIs, backend services and event-driven integrations.
+I turn commercial problems into testable systems — connecting CRM data, qualification logic, APIs and human workflows.
 
-MBA, TIAS School for Business and Society, Netherlands. Based in India, with international experience across Europe and India.
+My background is six-plus years in enterprise partnerships, sales, revenue operations and customer success, with an MBA from TIAS School for Business and Society in the Netherlands. I've worked alongside engineering teams to scale real business operations. Now I'm building the technical layer myself, combining commercial judgement with AI-assisted software development.
 
 [LinkedIn](https://www.linkedin.com/in/kartikeyjain94/) · [Engineering portfolio](https://github.com/kartikeyj94-maker/builder-track-2027) · [Learning log](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/LEARNING_LOG.md)
 
 ---
 
-## Commercial impact
+## From commercial execution to technical delivery
 
-| Experience | Business outcome |
+| Business experience | What I've done |
 |---|---|
-| Strategic partnerships — Orange Health Labs | Managed a **$1.8M+ partner portfolio** across 50+ strategic accounts, including Amazon, Tata MD and Ultrahuman. |
-| API-enabled operations | Collaborated with engineering to automate approximately 90% of 15,000 monthly partner orders, reducing operational errors from around 30% to below 1%. |
-| GTM and RevOps consulting | Built commercial workflows using Clay, HubSpot and AI-assisted automation; experience in ICP research, pipeline management and founder-led GTM execution. |
+| Strategic partnerships | Managed a **$1.8M+ partner portfolio** across 50+ strategic accounts at Orange Health Labs, including Amazon, Tata MD and Ultrahuman. |
+| API-enabled operations | Collaborated with engineering to automate approximately **90% of 15,000 monthly diagnostic orders**, reducing processing errors from around 30% to below 1%. |
+| GTM & RevOps consulting | Built HubSpot and Clay workflows, researched target accounts, and supported commercial execution for startups across Europe and India. |
 
-My approach: start with the business problem, understand the customer journey, then build, test and measure the right technical solution.
-
-## What I build
-
-- **GTM systems:** Account research, ICP scoring, buying-signal research, enrichment, lead qualification and routing.
-- **Revenue infrastructure:** CRM integrations, data validation, deduplication, contact sync and human-review workflows.
-- **Technical delivery:** REST APIs, webhooks, authentication, SQL-backed persistence, API testing and customer onboarding prototypes.
-- **AI-assisted workflows:** Structured research, Claygent, development with coding assistants and defensible automation.
+The projects below are personal development prototypes inspired by these experiences. Their synthetic demo results are not customer outcomes.
 
 ---
 
 ## Featured projects
 
-### 01 — GTM Intelligence & CRM Integration Engine
+### 01 — RevOps Automation Engine
+**CRM Intelligence Assistant · v1.0 release candidate**
 
-**Clay · n8n · HubSpot · Python · FastAPI · Cloudflare Tunnel · SQLite**
+Python · FastAPI · Pydantic · Salesforce REST · SQL · SQLite
 
-An integrated GTM engine for validating prospect data, preparing CRM contact previews and routing records that need more evidence or human review.
+**Problem:** Incomplete, duplicate and inconsistent CRM records make qualification, reporting and automation unreliable.
 
-[![Watch the GTM Intelligence Engine portfolio demo](https://img.youtube.com/vi/d0H2qNCnqWk/mqdefault.jpg)](https://youtu.be/d0H2qNCnqWk)
+**What I built**
+- Configurable lead qualification, Unicode-aware deduplication, domain normalisation and CSV validation.
+- CRM hygiene reporting for ownership, follow-ups and required-field completeness.
+- A read-only CRM summary API with validated inputs, typed responses and safe error handling.
+- Salesforce Developer Edition extraction and SQLite synchronisation; SQL analytics for overdue opportunities and pipeline concentration.
+- Safe CRM contact-update previews with explicit approval, conflict protection and mock PATCH/read-back verification.
 
-[Watch the narrated GTM pipeline demo (2:38)](https://youtu.be/d0H2qNCnqWk) — Clay → n8n → FastAPI → SQLite, with qualification safeguards, duplicate prevention and zero CRM writes in this synthetic-data development demonstration.
+**Demonstrated:** 71 Salesforce development-org records persisted; repeat synchronisation maintained record counts. A separate synthetic CRM demo processed seven leads into four unique valid records, three of them priority, and reproduced HTTP 200 and 422.
 
-```mermaid
-flowchart LR
-    A[Clay] --> B[n8n]
-    B --> C[Cloudflare Tunnel]
-    C --> D[FastAPI]
-    D --> E[Validation & qualification]
-    E --> F[SQLite review queue]
-```
+[Project case study & quickstart](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/learning/CRM_INTELLIGENCE_README.md) · [Integration evidence](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/learning/crm-integrations) · [Latest regression fix](https://github.com/kartikeyj94-maker/builder-track-2027/pull/45)
 
-- Personally operated a live, authenticated Clay → n8n → FastAPI → SQLite workflow using synthetic contacts.
-- Implemented strict Pydantic schema validation, independent authentication credentials, explicit checkbox normalization and evidence-aware qualification.
-- Verified duplicate protection with SHA-256 snapshot fingerprints, unique database IDs and persistence across server restarts.
-- Validated Clay REST and CLI/OAuth connectivity, HubSpot REST retrieval and approval-gated contact synchronization through a separate test-portal writer.
-- Created and verified three approved synthetic contacts in a designated HubSpot test portal; duplicate and unverified contacts were blocked in sync tests.
-- **32 new webhook and queue tests; 502 passing learning-suite tests** after PR #34. PR and post-merge CI passed.
+**Reusable companion tool:** [CRM Revenue Leak Auditor](https://github.com/kartikeyj94-maker/crm-revenue-leak-auditor) — a read-only Python auditing engine for missing ownership, duplicates, stalled opportunities and flagged pipeline value. Its standalone README documents 664 local passing tests and 99.90% statement coverage.
 
-[Source code](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/learning/crm-integrations) · [Live API validation](https://github.com/kartikeyj94-maker/builder-track-2027/pull/31) · [Test contact creation](https://github.com/kartikeyj94-maker/builder-track-2027/pull/32) · [Clay-to-HubSpot sync](https://github.com/kartikeyj94-maker/builder-track-2027/pull/33) · [Event-driven pipeline](https://github.com/kartikeyj94-maker/builder-track-2027/pull/34)
+### 02 — AI Lead Qualification & Routing Agent
+**Deterministic foundation today; LLM agent layer next**
 
-*Scope: live development testing over a temporary HTTPS tunnel, not production hosting. The event-driven flow executes zero CRM writes; the separate approved contact writer is restricted to synthetic records in a test portal. Full company enrichment, permanent deployment and automated review resolution remain future work.*
+Clay · n8n · HubSpot · Python · FastAPI · SQLite · Postman
 
-### 02 — Customer Onboarding & Health Engine
+**Problem:** Prospect research, CRM data and enrichment live in separate tools. Fit alone does not establish readiness or permission to contact.
 
-**FastAPI · Pydantic · Python · CRM webhooks · Customer Success**
+[![Watch the narrated GTM review pipeline demo](https://img.youtube.com/vi/d0H2qNCnqWk/mqdefault.jpg)](https://youtu.be/d0H2qNCnqWk)
 
-A backend prototype that transforms simulated CRM deal closures into onboarding plans, customer health scores, prioritized CSM actions and portfolio intelligence.
+[Watch the end-to-end demo (2:38)](https://youtu.be/d0H2qNCnqWk)
 
-- **10 REST endpoints and 208 passing standalone CI tests.**
-- Authenticated simulated webhooks, idempotent event handling and atomic persistence.
-- Customer risk classification, task orchestration and contract-value reporting.
-- Personally operated a six-scene product demonstration using fictional customer data.
+- Personally operated a live development Clay → n8n → FastAPI → SQLite pipeline using synthetic contacts and a temporary HTTPS tunnel.
+- Implemented strict validation, authenticated intake, missing-evidence review routing and SHA-256 snapshot deduplication.
+- Verified persistence across restarts and repeated submissions. No CRM writes occurred in the webhook demonstration.
+- Built a separate signal-led campaign lab: five synthetic prospects, two evidence-grounded drafts, duplicate/DNC suppression, simulated waterfall enrichment and a manual approval gate. No emails sent.
 
-[Repository](https://github.com/kartikeyj94-maker/customer-onboarding-engine) · [Case study](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/CASE_STUDY.md) · [Architecture](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/ARCHITECTURE.md) · [Demo](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/DEMO.md) · [API evidence](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/assets/swagger-api.png)
+[Integration engine](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/learning/crm-integrations) · [Webhook implementation PR](https://github.com/kartikeyj94-maker/builder-track-2027/pull/34) · [Signal-based GTM lab](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/signal-gtm-engine) · [Campaign case study (release candidate)](https://github.com/kartikeyj94-maker/builder-track-2027/blob/f808f1381daa95edc581544e9f1c04306ede1ddc/learning/CLAY_SIGNAL_LED_CASE_STUDY.md)
 
-### 03 — Open-source B2B ICP Lead Scorer
+**Reusable companion tool:** [B2B ICP & Lead Qualification Engine](https://github.com/kartikeyj94-maker/b2b-icp-lead-scorer) — configurable scoring and batch qualification; MIT-licensed, v0.2.0 beta, with a documented 25-test local baseline.
 
-**Python · Configurable scoring · CSV · Data quality**
+*Next: structured LLM outputs, tool calling, grounded retrieval, labelled evaluations and cost/latency measurement. The current scoring and routing are deterministic.*
 
-A reusable weighted-scoring utility for B2B qualification, batch processing, missing-data detection and priority classification. **25 locally passing tests; MIT licensed.**
+### 03 — Enterprise CRM Onboarding & AI Transformation
+**Customer Onboarding & Health Engine + CRM governance design**
 
-[Repository](https://github.com/kartikeyj94-maker/b2b-icp-lead-scorer)
+FastAPI · Pydantic · HMAC · HubSpot · Product discovery
 
-### Additional RevOps and GTM projects
+**Problem:** Manual sales-to-CS handovers, inconsistent onboarding and poor visibility into customer risk create avoidable revenue exposure.
 
-| Project | Business problem addressed |
-|---|---|
-| [CRM Intelligence Assistant](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/learning/CRM_INTELLIGENCE_README.md) | Inconsistent CRM data, duplicate records, missing ownership and operational reporting |
-| [Signal-Based GTM Engine](https://github.com/kartikeyj94-maker/builder-track-2027/tree/main/signal-gtm-engine) | Account prioritization using Claygent research, buying signals and a 20-company research experiment |
-| [Enterprise CRM Transformation](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/learning/hubspot-ai/30-day-crm-audit-rebuild.md) | CRM governance, lifecycle workflows, adoption and a 30-day audit/rebuild proposal |
+[![Watch the Customer Onboarding & Health Engine demo](https://img.youtube.com/vi/JEsjmXLZdqk/mqdefault.jpg)](https://youtu.be/JEsjmXLZdqk)
 
----
+[Watch the product demo (4:36)](https://youtu.be/JEsjmXLZdqk)
 
-## Technical toolkit
+- Built a local service with 10 REST endpoints, explainable customer health scores, onboarding task plans and prioritised CSM actions.
+- Verified signed simulated CRM events, idempotency, concurrent duplicate handling and atomic persistence.
+- Demonstrated three fictional accounts representing $144k in contract value, with $36k flagged at risk.
+- Documented a CRM transformation approach: completeness checks, human approval for sensitive fields, evidence-backed proposals and stale-state protection requirements, informed by two reported discovery conversations.
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?logo=hubspot&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?logo=salesforce&logoColor=white)
-![Clay](https://img.shields.io/badge/Clay-7655D6)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare_Tunnel-F38020?logo=cloudflare&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white)
+[Standalone onboarding repository](https://github.com/kartikeyj94-maker/customer-onboarding-engine) · [Architecture](https://github.com/kartikeyj94-maker/customer-onboarding-engine/blob/main/docs/ARCHITECTURE.md) · [CRM process redesign](https://github.com/kartikeyj94-maker/builder-track-2027/blob/main/learning/crm-process-redesign.md)
 
-| Domain | Tools and practices applied or explored |
-|---|---|
-| **GTM & RevOps** | Clay, Claygent, HubSpot CRM, Salesforce, n8n, ICP scoring, enrichment, lifecycle management, CRM governance |
-| **API & backend engineering** | Python, JavaScript, FastAPI, Pydantic, Uvicorn, requests, REST APIs, HTTP, JSON, webhooks |
-| **Data & storage** | SQL, SQLite, CSV, data normalization, schema validation, field mapping, duplicate detection, SHA-256 snapshot fingerprints |
-| **Integration & networking** | Cloudflare Quick Tunnel, HTTPS, localhost services, Clay CLI, OAuth, header authentication |
-| **API testing & security** | Postman, Postman Vault, curl, Swagger/OpenAPI, macOS Keychain, credential isolation, dry-run safeguards |
-| **Development & reliability** | Git, GitHub, feature branches, PRs, GitHub Actions, Pytest, mocked integrations, regression testing, idempotency |
-| **AI-assisted building** | Cursor, Claude Code, ChatGPT, Claygent; structured research, debugging, documentation and code review |
+The onboarding service has a documented **208 passing standalone CI tests**. The broader governance workflow is a design proposal, not a deployed production approval system.
 
 ---
 
 ## Engineering evidence
 
+**Checkpoint: December 30, 2026**
+
 [![Builder Track CI](https://github.com/kartikeyj94-maker/builder-track-2027/actions/workflows/python-tests.yml/badge.svg?branch=main)](https://github.com/kartikeyj94-maker/builder-track-2027/actions/workflows/python-tests.yml)
 [![Onboarding Engine CI](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/workflows/tests.yml)
 
-| Milestone | Verified evidence |
+| Scope | Verification |
 |---|---|
-| Learning regression suite | **502 passing tests** locally on December 27, 2026 (`python -m pytest learning -q`) |
-| Event-driven GTM review | **26 webhook API tests + 6 SQLite queue tests**, included in the 502 |
-| Live integration | Clay REST/CLI, HubSpot REST and n8n cloud → temporary HTTPS tunnel → local FastAPI |
-| Reliability | Repeated identical submissions created one queue record; persistence verified after server restart |
-| CI/CD | [PR #34 merged](https://github.com/kartikeyj94-maker/builder-track-2027/pull/34) and [post-merge CI passed](https://github.com/kartikeyj94-maker/builder-track-2027/actions/runs/52125974524) |
-| Standalone onboarding engine | **208 passing CI tests**, reported separately |
+| Builder Track learning suite | **605 passing local regression tests** |
+| Original ICP scoring prototype | **20 passing local tests**, run separately |
+| Builder Track CI | [Passing Python, onboarding and JavaScript jobs](https://github.com/kartikeyj94-maker/builder-track-2027/actions/runs/52801861875) on the documentation release branch |
+| Standalone onboarding engine | [208 passing CI tests](https://github.com/kartikeyj94-maker/customer-onboarding-engine/actions/runs/47954628518) |
+| Standalone ICP scorer | [25-test local baseline](https://github.com/kartikeyj94-maker/b2b-icp-lead-scorer) |
+| Standalone revenue leak auditor | [664 local tests and 99.90% statement coverage](https://github.com/kartikeyj94-maker/crm-revenue-leak-auditor) as documented in that repository |
 
-Test counts describe different suites and are not added together.
+These counts have different scopes and may overlap in implementation history; they are not summed into one test total. The learning suite had two existing dependency deprecation warnings. GitHub Actions runs selected suites rather than every local learning test.
 
-## Building in public
+## Technical toolkit
 
-I'm following a structured **450-hour Builder Track** across revenue engineering, AI delivery and B2B product development.
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![HubSpot](https://img.shields.io/badge/HubSpot-FF7A59?logo=hubspot&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?logo=salesforce&logoColor=white)
+![Clay](https://img.shields.io/badge/Clay-7655D6)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?logo=postman&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 
-My current focus is backend foundations, CRM integration, API reliability and commercial automation. Next: programmatic LLM integration, structured outputs, tool calling, evaluations and cloud deployment.
+| Area | Applied tools and practices |
+|---|---|
+| Revenue systems | ICP design, signal-based qualification, CRM hygiene, workflow routing, customer onboarding |
+| Backend & integration | Python, FastAPI, Pydantic, REST, OAuth, webhooks, HMAC, Postman |
+| Data engineering foundations | SQL, SQLite, CSV, JSON, normalisation, schema validation, transactional upserts |
+| Reliability & governance | Pytest, GitHub Actions, mocks, idempotency, read-only access, dry-run previews, approval and review |
+| Product & delivery | PRDs, discovery, process redesign, implementation planning, adoption metrics and pilot design |
+| AI-assisted development | Cursor, Claude Code, ChatGPT and Claygent |
 
-I use AI coding assistants as development collaborators, while building independent understanding through debugging, tests and assessment. These are guided portfolio prototypes, not claims of production software engineering or autonomous AI deployment. Professional business outcomes are separate from the learning projects.
+---
+
+## Building in public · Builder Track 2027
+
+I'm following a structured **450-hour curriculum** across revenue engineering, applied AI and enterprise implementation.
+
+**Current focus:** reliable CRM integrations, data quality, commercial automation and backend foundations.
+
+**Coming next:** LLM integration, schema-constrained outputs, tool calling, RAG, evaluations, model selection, observability, cloud deployment and enterprise AI adoption.
+
+I document my work through pull requests, reproducible examples, case studies and independent learning assessments. I use AI coding assistants as collaborators and distinguish guided development from independent proficiency. These are local or controlled development prototypes; I do not claim production deployment, autonomous sales agents or measured customer ROI.
+
+[Explore the engineering portfolio](https://github.com/kartikeyj94-maker/builder-track-2027)
 
 ---
 
 ## Let's build something useful
 
-I'm interested in roles and projects where commercial judgment, customer empathy and technical execution meet:
+I'm interested in **GTM Engineering, RevOps / Revenue Systems, AI Solutions & Deployment and Technical Implementation** roles where I can bridge commercial needs, product thinking and engineering delivery.
 
-**GTM Engineer · RevOps / Revenue Systems · Technical Implementation · AI Solutions & Deployment**
+Based in India, with experience across Europe and India; open to working with international teams.
 
-I enjoy taking an ambiguous business problem, working with commercial and technical teams, and helping turn it into a system that customers can actually use.
+[Connect on LinkedIn](https://www.linkedin.com/in/kartikeyjain94/) · [Browse repositories](https://github.com/kartikeyj94-maker?tab=repositories)
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/kartikeyjain94/) · [Browse my projects](https://github.com/kartikeyj94-maker?tab=repositories)
+**Commercial operator. Technical builder. Continuous learner.**
