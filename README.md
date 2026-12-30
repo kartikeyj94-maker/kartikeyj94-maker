@@ -148,14 +148,21 @@ I document my work through pull requests, reproducible examples, case studies an
 
 ---
 
-## Beyond the keyboard
+## 🎉 Beyond the keyboard
 
-Away from work, I enjoy hosting pub quizzes, playing poker and padel, cycling, following Manchester United and Formula 1, and exploring long-term investing. I also enjoy solo travel, board games and improv, and have volunteered with community organisations in the Netherlands.
+Life isn't all APIs, pull requests and CRM records.
 
-### Currently reading
+- 🃏 **Poker & investing** — playing the long game, making decisions under uncertainty.
+- 🧠 **Pub quizzes & board games** — usually the quizmaster, always curious.
+- 🎾 **Padel & cycling** — a good excuse to get away from my laptop.
+- ⚽ **Manchester United & Formula 1** 🏎️ — a weekly exercise in patience and a love of race strategy.
+- 🎭 **Improv** — because not everything needs a playbook.
+- 🌍 **Solo travel & community** — exploring new places and giving back, including volunteering in the Netherlands.
 
-- *Tuesdays with Morrie* — Mitch Albom. Reflections on life, relationships and what matters.
-- *Fooled by Randomness* — Nassim Nicholas Taleb. Luck, probability and decision-making under uncertainty.
+### 📚 Currently reading
+
+- ☕ ***Tuesdays with Morrie*** — Mitch Albom. A reminder of what matters beyond work.
+- 🎲 ***Fooled by Randomness*** — Nassim Nicholas Taleb. Luck, probability and why outcomes don't always reflect good decisions.
 
 ---
 
