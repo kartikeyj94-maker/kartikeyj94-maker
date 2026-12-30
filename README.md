@@ -148,6 +148,17 @@ I document my work through pull requests, reproducible examples, case studies an
 
 ---
 
+## Beyond the keyboard
+
+Away from work, I enjoy hosting pub quizzes, playing poker and padel, cycling, following Manchester United and Formula 1, and exploring long-term investing. I also enjoy solo travel, board games and improv, and have volunteered with community organisations in the Netherlands.
+
+### Currently reading
+
+- *Tuesdays with Morrie* — Mitch Albom. Reflections on life, relationships and what matters.
+- *Fooled by Randomness* — Nassim Nicholas Taleb. Luck, probability and decision-making under uncertainty.
+
+---
+
 ## Let's build something useful
 
 I'm interested in **GTM Engineering, RevOps / Revenue Systems, AI Solutions & Deployment and Technical Implementation** roles where I can bridge commercial needs, product thinking and engineering delivery.
