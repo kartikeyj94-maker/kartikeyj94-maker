@@ -154,7 +154,7 @@ Life isn't all APIs, pull requests and CRM records.
 
 - 🃏 **Poker & investing** — playing the long game, making decisions under uncertainty.
 - 🧠 **Pub quizzes & board games** — usually the quizmaster, always curious.
-- 🎾 **Padel & cycling** — a good excuse to get away from my laptop.
+- 🎾 **Padel & Pickleball** — a good excuse to get away from my laptop.
 - ⚽ **Manchester United & Formula 1** 🏎️ — a weekly exercise in patience and a love of race strategy.
 - 🎭 **Improv** — because not everything needs a playbook.
 - 🌍 **Solo travel & community** — exploring new places and giving back, including volunteering in the Netherlands.
